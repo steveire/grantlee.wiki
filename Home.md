@@ -16,17 +16,6 @@ Apidox
 
 http://www.grantlee.org/apidox ([Qt Assistant qch file](www.grantlee.org/grantlee-050.qch))
 
-Talks
-
-    Gran Canaria Desktop Summit 2009: Slides - Video
-    Technical Presentation May 2009: Slides
-    Python Ireland June 2009: Slides
-
-Blog posts
-
-    Some Clarifications regarding Grantlee
-    Email rendering with Grantlee
-
 Author/ Maintainer
 
 Stephen Kelly < steveire .at. gmail.com >
